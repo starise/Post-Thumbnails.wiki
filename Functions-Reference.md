@@ -1,5 +1,3 @@
-## Functions Reference
-
 ### `has_post_thumbnail()`
 
 Returns true if the post has the specified thumbnail, else false.
