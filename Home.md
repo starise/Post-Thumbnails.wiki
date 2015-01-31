@@ -46,7 +46,7 @@ Returns an HTML element representing the Post Thumbnail, if there is any, otherw
 > Usage:
 
 ```php
-MultiPostThumbnails::get_the_post_thumbnail( $thumb_id, $post_id, $size, $attr, $link_to_original )
+PostThumbnails::get_the_post_thumbnail( $thumb_id, $post_id, $size, $attr, $link_to_original )
 ```
 
 > Parameters:
