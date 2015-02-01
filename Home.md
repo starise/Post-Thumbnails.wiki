@@ -12,7 +12,7 @@ PostThumbnails::has_post_thumbnail( $thumb_id, $post_id )
 
 > Parameters:
 
-* `$id` *(string)* __required__: The id used to register the thumbnail.
+* `$thumb_id` *(string)* __required__: The id used to register the thumbnail.
 * `$post_id` *(int)* *optional*: The post ID of the post the thumbnail is set on. 
   Defaults to the post ID of the currently queried object.
 
@@ -57,7 +57,7 @@ Uses the same arguments as `PostThumbnails::the_post_thumbnail()` as detailed ab
 
 ### `get_post_thumbnail_id()`
 
-Get the WordPress Attachment ID of the thumbnail attachment.
+Get Attachment ID (int) of the thumbnail attached to Post.
 
 > Usage:
 
@@ -79,7 +79,7 @@ Get the URL of the thumbnail.
 > Usage:
 
 ```php
-PostThumbnails::get_post_thumbnail_url( $thumb_id, $post_id )
+PostThumbnails::get_post_thumbnail_url( $thumb_id, $post_id, $size )
 ```
 
 > Parameters:
